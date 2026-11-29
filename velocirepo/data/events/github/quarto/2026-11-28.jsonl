@@ -1,0 +1,5 @@
+{"source":"github","type":"fork","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-28T11:02:32Z","user":"seragAhmed"}
+{"source":"github","type":"pr_open","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-28T13:49:27Z","ref":15436,"user":"seragAhmed"}
+{"source":"github","type":"comment","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-28T13:49:47Z","ref":15436,"user":"posit-snyk-bot"}
+{"source":"github","type":"comment","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-28T22:28:47Z","ref":12274,"user":"floholl"}
+{"source":"github","type":"fork","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-28T22:40:31Z","user":"arianlyf"}

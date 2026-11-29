@@ -1,16 +1,6 @@
 {
   "findings": [
     {
-      "id": "2f4aee441e95",
-      "check": "reconcile.unavailable",
-      "severity": "warning",
-      "source": "github",
-      "project": "yamark",
-      "target": "t-kalinowski/yamark",
-      "message": "no reference totals to compare with: the repository can't be searched",
-      "since": "2026-11-28"
-    },
-    {
       "id": "412d36e13ef3",
       "check": "fetch.failed",
       "severity": "error",
@@ -26,7 +16,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 13 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 14 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -43,6 +33,16 @@
       "since": "2026-11-07"
     },
     {
+      "id": "779950395e6c",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "github",
+      "project": "commons",
+      "target": "posit-dev/commons",
+      "message": "no data for the last 3 days, while it had data on 24 of the 28 days before",
+      "since": "2026-11-29"
+    },
+    {
       "id": "877df53e6214",
       "check": "data.freshness",
       "severity": "warning",
@@ -50,7 +50,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 13 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 14 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
@@ -60,8 +60,19 @@
       "source": "github",
       "project": "mcp-repl",
       "target": "posit-dev/mcp-console",
-      "message": "no data for the last 3 days, while it had data on 25 of the 28 days before",
+      "message": "no data for the last 3 days, while it had data on 24 of the 28 days before",
       "since": "2026-11-27"
+    },
+    {
+      "id": "ab0845478c3c",
+      "check": "reconcile.totals",
+      "severity": "warning",
+      "source": "github",
+      "project": "assistant-feedback",
+      "target": "posit-dev/assistant-feedback",
+      "key": "issue_open",
+      "message": "the API reports 12 issues opened, against 9 stored (missing data; tolerance 2)",
+      "since": "2026-11-29"
     },
     {
       "id": "c87c1ecabc49",
