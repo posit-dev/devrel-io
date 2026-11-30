@@ -1,6 +1,41 @@
 {
   "findings": [
     {
+      "id": "15651ea26799",
+      "check": "reconcile.totals",
+      "severity": "warning",
+      "source": "github",
+      "project": "positron",
+      "target": "posit-dev/positron",
+      "key": "issue_open",
+      "message": "the API reports 220 issues opened, against 223 stored (duplicated data; tolerance 2)",
+      "since": "2026-11-30"
+    },
+    {
+      "id": "1b13ebbf5ab5",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "github",
+      "project": "ark",
+      "target": "posit-dev/ark",
+      "message": "no data for the last 3 days, while it had data on 24 of the 28 days before",
+      "since": "2026-11-30"
+    },
+    {
+      "id": "25c17c6374df",
+      "check": "data.integrity",
+      "severity": "error",
+      "source": "github",
+      "project": "rmariadb",
+      "target": "r-dbi/RMariaDB",
+      "key": "events duplicates added",
+      "message": "1 events stored twice (comment: 1) on 2026-11-29",
+      "paths": [
+        "events/github/rmariadb/"
+      ],
+      "since": "2026-11-30"
+    },
+    {
       "id": "412d36e13ef3",
       "check": "fetch.failed",
       "severity": "error",
@@ -16,7 +51,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 14 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 15 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -39,8 +74,21 @@
       "source": "github",
       "project": "commons",
       "target": "posit-dev/commons",
-      "message": "no data for the last 3 days, while it had data on 24 of the 28 days before",
+      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
       "since": "2026-11-29"
+    },
+    {
+      "id": "838343faa92c",
+      "check": "data.integrity",
+      "severity": "warning",
+      "source": "github",
+      "project": "rmariadb",
+      "key": "duplicate events/github/rmariadb/2026-11-29.jsonl",
+      "message": "line 248: duplicate of line 247",
+      "paths": [
+        "events/github/rmariadb/2026-11-29.jsonl"
+      ],
+      "since": "2026-11-30"
     },
     {
       "id": "877df53e6214",
@@ -50,7 +98,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 14 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 15 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
@@ -60,19 +108,8 @@
       "source": "github",
       "project": "mcp-repl",
       "target": "posit-dev/mcp-console",
-      "message": "no data for the last 3 days, while it had data on 24 of the 28 days before",
+      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
       "since": "2026-11-27"
-    },
-    {
-      "id": "ab0845478c3c",
-      "check": "reconcile.totals",
-      "severity": "warning",
-      "source": "github",
-      "project": "assistant-feedback",
-      "target": "posit-dev/assistant-feedback",
-      "key": "issue_open",
-      "message": "the API reports 12 issues opened, against 9 stored (missing data; tolerance 2)",
-      "since": "2026-11-29"
     },
     {
       "id": "c87c1ecabc49",
@@ -86,6 +123,16 @@
         "events/github/connect-actions/2026-11-09.jsonl"
       ],
       "since": "2026-11-10"
+    },
+    {
+      "id": "ea33aaedfc67",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "github",
+      "project": "open-source-website",
+      "target": "posit-dev/open-source-website",
+      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
+      "since": "2026-11-30"
     }
   ]
 }
