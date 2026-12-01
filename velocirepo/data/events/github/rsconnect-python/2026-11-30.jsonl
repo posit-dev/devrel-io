@@ -1,0 +1,4 @@
+{"source":"github","type":"pr_open","project_id":"rsconnect-python","target":"posit-dev/rsconnect-python","datetime":"2026-11-30T10:07:32Z","ref":1000,"user":"posit-connect-projects"}
+{"source":"github","type":"comment","project_id":"rsconnect-python","target":"posit-dev/rsconnect-python","datetime":"2026-11-30T10:08:00Z","ref":1000,"user":"github-actions[bot]"}
+{"source":"github","type":"comment","project_id":"rsconnect-python","target":"posit-dev/rsconnect-python","datetime":"2026-11-30T10:11:33Z","ref":1000,"user":"github-actions[bot]"}
+{"source":"github","type":"pr_merge","project_id":"rsconnect-python","target":"posit-dev/rsconnect-python","datetime":"2026-11-30T12:51:14Z","ref":1000,"user":"posit-connect-projects"}

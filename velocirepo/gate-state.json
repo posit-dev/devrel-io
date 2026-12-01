@@ -1,15 +1,14 @@
 {
   "findings": [
     {
-      "id": "15651ea26799",
-      "check": "reconcile.totals",
+      "id": "07f961f571f5",
+      "check": "data.volume",
       "severity": "warning",
-      "source": "github",
-      "project": "positron",
-      "target": "posit-dev/positron",
-      "key": "issue_open",
-      "message": "the API reports 220 issues opened, against 223 stored (duplicated data; tolerance 2)",
-      "since": "2026-11-30"
+      "source": "pypi",
+      "project": "greenwood",
+      "target": "greenwood",
+      "message": "no data for the last 3 days, while it had data on 24 of the 28 days before",
+      "since": "2026-12-01"
     },
     {
       "id": "1b13ebbf5ab5",
@@ -18,22 +17,28 @@
       "source": "github",
       "project": "ark",
       "target": "posit-dev/ark",
-      "message": "no data for the last 3 days, while it had data on 24 of the 28 days before",
+      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
       "since": "2026-11-30"
     },
     {
-      "id": "25c17c6374df",
-      "check": "data.integrity",
-      "severity": "error",
-      "source": "github",
-      "project": "rmariadb",
-      "target": "r-dbi/RMariaDB",
-      "key": "events duplicates added",
-      "message": "1 events stored twice (comment: 1) on 2026-11-29",
-      "paths": [
-        "events/github/rmariadb/"
-      ],
-      "since": "2026-11-30"
+      "id": "28c03338c5d1",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "cran",
+      "project": "data-dict",
+      "target": "datadict",
+      "message": "no data for the last 3 days, while it had data on 28 of the 28 days before",
+      "since": "2026-12-01"
+    },
+    {
+      "id": "2b30a4b8f1d8",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "pypi",
+      "project": "fieldsurveys",
+      "target": "fieldsurveys",
+      "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
+      "since": "2026-12-01"
     },
     {
       "id": "412d36e13ef3",
@@ -51,7 +56,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 15 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 16 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -68,14 +73,14 @@
       "since": "2026-11-07"
     },
     {
-      "id": "779950395e6c",
-      "check": "data.volume",
+      "id": "6aede4b017ce",
+      "check": "reconcile.unavailable",
       "severity": "warning",
       "source": "github",
-      "project": "commons",
-      "target": "posit-dev/commons",
-      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
-      "since": "2026-11-29"
+      "project": "elf",
+      "target": "cak/elf",
+      "message": "no reference totals to compare with: the repository can't be searched",
+      "since": "2026-12-01"
     },
     {
       "id": "838343faa92c",
@@ -98,18 +103,8 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 15 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 16 days behind; the limit is 2",
       "since": "2026-11-18"
-    },
-    {
-      "id": "98db71f1a0b5",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "github",
-      "project": "mcp-repl",
-      "target": "posit-dev/mcp-console",
-      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
-      "since": "2026-11-27"
     },
     {
       "id": "c87c1ecabc49",
@@ -123,16 +118,6 @@
         "events/github/connect-actions/2026-11-09.jsonl"
       ],
       "since": "2026-11-10"
-    },
-    {
-      "id": "ea33aaedfc67",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "github",
-      "project": "open-source-website",
-      "target": "posit-dev/open-source-website",
-      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
-      "since": "2026-11-30"
     }
   ]
 }

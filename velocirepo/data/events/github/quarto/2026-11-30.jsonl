@@ -1,0 +1,16 @@
+{"source":"github","type":"pr_open","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T05:15:59Z","ref":15437,"user":"quarto-dev-bot"}
+{"source":"github","type":"comment","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T05:16:22Z","ref":15437,"user":"posit-snyk-bot"}
+{"source":"github","type":"pr_merge","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T10:09:06Z","ref":15437,"user":"quarto-dev-bot"}
+{"source":"github","type":"comment","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T10:40:51Z","ref":15056,"user":"mcanouil"}
+{"source":"github","type":"comment","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T12:06:24Z","ref":14907,"user":"Ido-deBaat"}
+{"source":"github","type":"pr_merge","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T13:51:52Z","ref":15434,"user":"cderv"}
+{"source":"github","type":"comment","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T16:02:58Z","ref":14907,"user":"cscheid"}
+{"source":"github","type":"comment","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T16:11:16Z","ref":15431,"user":"cscheid"}
+{"source":"github","type":"pr_merge","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T16:39:17Z","ref":15436,"user":"seragAhmed"}
+{"source":"github","type":"issue_close","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T16:39:19Z","ref":15428,"user":"mcanouil"}
+{"source":"github","type":"issue_open","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T16:49:39Z","ref":15438,"user":"mcanouil"}
+{"source":"github","type":"issue_open","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T16:51:19Z","ref":15439,"user":"mcanouil"}
+{"source":"github","type":"issue_open","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T16:54:44Z","ref":15440,"user":"mcanouil"}
+{"source":"github","type":"pr_merge","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T19:05:24Z","ref":15424,"user":"posit-snyk-bot"}
+{"source":"github","type":"pr_open","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T19:19:47Z","ref":15441,"user":"cderv"}
+{"source":"github","type":"comment","project_id":"quarto","target":"quarto-dev/quarto-cli","datetime":"2026-11-30T19:20:13Z","ref":15441,"user":"posit-snyk-bot"}
