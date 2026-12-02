@@ -1,0 +1,6 @@
+{"source":"github","type":"pr_merge","project_id":"ggsql","target":"posit-dev/ggsql","datetime":"2026-12-01T09:20:33Z","ref":618,"user":"paddor"}
+{"source":"github","type":"issue_close","project_id":"ggsql","target":"posit-dev/ggsql","datetime":"2026-12-01T09:20:35Z","ref":556,"user":"samclark2015"}
+{"source":"github","type":"comment","project_id":"ggsql","target":"posit-dev/ggsql","datetime":"2026-12-01T09:41:28Z","ref":597,"user":"teunbrand"}
+{"source":"github","type":"pr_merge","project_id":"ggsql","target":"posit-dev/ggsql","datetime":"2026-12-01T09:42:15Z","ref":604,"user":"teunbrand"}
+{"source":"github","type":"issue_close","project_id":"ggsql","target":"posit-dev/ggsql","datetime":"2026-12-01T09:42:17Z","ref":602,"user":"teunbrand"}
+{"source":"github","type":"comment","project_id":"ggsql","target":"posit-dev/ggsql","datetime":"2026-12-01T11:27:49Z","ref":624,"user":"teunbrand"}
