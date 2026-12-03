@@ -1,0 +1,4 @@
+{"source":"github","type":"fork","project_id":"bit64","target":"r-lib/bit64","datetime":"2026-12-02T11:48:10Z","user":"yucheng-du"}
+{"source":"github","type":"pr_open","project_id":"bit64","target":"r-lib/bit64","datetime":"2026-12-02T11:48:15Z","ref":393,"user":"yucheng-du"}
+{"source":"github","type":"pr_open","project_id":"bit64","target":"r-lib/bit64","datetime":"2026-12-02T20:31:05Z","ref":394,"user":"MichaelChirico"}
+{"source":"github","type":"pr_merge","project_id":"bit64","target":"r-lib/bit64","datetime":"2026-12-02T21:40:28Z","ref":394,"user":"MichaelChirico"}
