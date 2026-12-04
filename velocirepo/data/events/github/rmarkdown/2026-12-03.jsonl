@@ -1,0 +1,9 @@
+{"source":"github","type":"pr_open","project_id":"rmarkdown","target":"rstudio/rmarkdown","datetime":"2026-12-03T13:47:12Z","ref":2656,"user":"M-Colley"}
+{"source":"github","type":"pr_open","project_id":"rmarkdown","target":"rstudio/rmarkdown","datetime":"2026-12-03T14:29:03Z","ref":2657,"user":"M-Colley"}
+{"source":"github","type":"pr_open","project_id":"rmarkdown","target":"rstudio/rmarkdown","datetime":"2026-12-03T15:13:43Z","ref":2658,"user":"M-Colley"}
+{"source":"github","type":"pr_merge","project_id":"rmarkdown","target":"rstudio/rmarkdown","datetime":"2026-12-03T18:02:59Z","ref":2656,"user":"M-Colley"}
+{"source":"github","type":"issue_close","project_id":"rmarkdown","target":"rstudio/rmarkdown","datetime":"2026-12-03T18:03:01Z","ref":2549,"user":"estedeahora"}
+{"source":"github","type":"pr_merge","project_id":"rmarkdown","target":"rstudio/rmarkdown","datetime":"2026-12-03T18:08:28Z","ref":2657,"user":"M-Colley"}
+{"source":"github","type":"issue_close","project_id":"rmarkdown","target":"rstudio/rmarkdown","datetime":"2026-12-03T18:08:30Z","ref":1568,"user":"janusvm"}
+{"source":"github","type":"comment","project_id":"rmarkdown","target":"rstudio/rmarkdown","datetime":"2026-12-03T18:14:33Z","ref":2549,"user":"yihui"}
+{"source":"github","type":"comment","project_id":"rmarkdown","target":"rstudio/rmarkdown","datetime":"2026-12-03T18:15:00Z","ref":1568,"user":"yihui"}

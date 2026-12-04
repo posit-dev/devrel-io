@@ -16,7 +16,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 18 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 19 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -46,6 +46,16 @@
       "since": "2026-12-02"
     },
     {
+      "id": "779950395e6c",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "github",
+      "project": "commons",
+      "target": "posit-dev/commons",
+      "message": "no data for the last 3 days, while it had data on 21 of the 28 days before",
+      "since": "2026-12-04"
+    },
+    {
       "id": "838343faa92c",
       "check": "data.integrity",
       "severity": "warning",
@@ -66,19 +76,19 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 18 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 19 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
-      "id": "92725712e487",
+      "id": "90ab09592c73",
       "check": "reconcile.totals",
       "severity": "warning",
       "source": "github",
-      "project": "bit",
-      "target": "r-lib/bit",
+      "project": "shinylive",
+      "target": "posit-dev/shinylive",
       "key": "pr_merge",
-      "message": "the API reports 44 merged pull requests, against 32 stored (missing data; tolerance 7)",
-      "since": "2026-12-03"
+      "message": "the API reports 135 merged pull requests, against 124 stored (missing data; tolerance 5)",
+      "since": "2026-12-04"
     },
     {
       "id": "c87c1ecabc49",
