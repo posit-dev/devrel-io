@@ -1,0 +1,17 @@
+{"source":"github","type":"pr_merge","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T16:53:23Z","ref":920,"user":"hadley"}
+{"source":"github","type":"issue_close","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T16:53:24Z","ref":917,"user":"hadley"}
+{"source":"github","type":"issue_close","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T16:53:24Z","ref":771,"user":"hadley"}
+{"source":"github","type":"comment","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T16:55:03Z","ref":922,"user":"hadley"}
+{"source":"github","type":"comment","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T16:58:19Z","ref":238,"user":"hadley"}
+{"source":"github","type":"pr_open","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T17:05:09Z","ref":928,"user":"hadley"}
+{"source":"github","type":"pr_open","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T17:14:28Z","ref":929,"user":"hadley"}
+{"source":"github","type":"pr_open","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T19:15:41Z","ref":930,"user":"hadley"}
+{"source":"github","type":"pr_merge","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T19:19:01Z","ref":928,"user":"hadley"}
+{"source":"github","type":"issue_close","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T19:19:02Z","ref":346,"user":"maelle"}
+{"source":"github","type":"pr_merge","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T20:07:06Z","ref":929,"user":"hadley"}
+{"source":"github","type":"issue_close","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T20:07:07Z","ref":238,"user":"jennybc"}
+{"source":"github","type":"issue_open","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T20:07:41Z","ref":931,"user":"hadley"}
+{"source":"github","type":"pr_merge","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T20:13:41Z","ref":930,"user":"hadley"}
+{"source":"github","type":"issue_close","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T20:13:43Z","ref":870,"user":"gaborcsardi"}
+{"source":"github","type":"pr_open","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T20:16:36Z","ref":932,"user":"hadley"}
+{"source":"github","type":"pr_merge","project_id":"httr2","target":"r-lib/httr2","datetime":"2026-12-04T20:24:09Z","ref":932,"user":"hadley"}

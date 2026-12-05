@@ -1,6 +1,16 @@
 {
   "findings": [
     {
+      "id": "2f4aee441e95",
+      "check": "reconcile.unavailable",
+      "severity": "warning",
+      "source": "github",
+      "project": "yamark",
+      "target": "t-kalinowski/yamark",
+      "message": "no reference totals to compare with: the repository can't be searched",
+      "since": "2026-12-05"
+    },
+    {
       "id": "412d36e13ef3",
       "check": "fetch.failed",
       "severity": "error",
@@ -16,7 +26,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 19 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 20 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -52,7 +62,7 @@
       "source": "github",
       "project": "commons",
       "target": "posit-dev/commons",
-      "message": "no data for the last 3 days, while it had data on 21 of the 28 days before",
+      "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
       "since": "2026-12-04"
     },
     {
@@ -76,19 +86,8 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 19 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 20 days behind; the limit is 2",
       "since": "2026-11-18"
-    },
-    {
-      "id": "90ab09592c73",
-      "check": "reconcile.totals",
-      "severity": "warning",
-      "source": "github",
-      "project": "shinylive",
-      "target": "posit-dev/shinylive",
-      "key": "pr_merge",
-      "message": "the API reports 135 merged pull requests, against 124 stored (missing data; tolerance 5)",
-      "since": "2026-12-04"
     },
     {
       "id": "c87c1ecabc49",
