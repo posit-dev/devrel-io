@@ -1,0 +1,15 @@
+{"source":"github","type":"pr_open","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T01:35:26Z","ref":1251,"user":"rich-iannone"}
+{"source":"github","type":"comment","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T01:38:51Z","ref":1251,"user":"codecov[bot]"}
+{"source":"github","type":"pr_open","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T01:59:59Z","ref":1252,"user":"LuisFigueroaG"}
+{"source":"github","type":"pr_merge","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T02:02:02Z","ref":1251,"user":"rich-iannone"}
+{"source":"github","type":"comment","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T02:04:15Z","ref":1252,"user":"codecov[bot]"}
+{"source":"github","type":"issue_close","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T02:26:04Z","ref":781,"user":"asterix314"}
+{"source":"github","type":"comment","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T02:26:04Z","ref":781,"user":"rich-iannone"}
+{"source":"github","type":"issue_close","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T02:30:52Z","ref":588,"user":"jrycw"}
+{"source":"github","type":"comment","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T14:34:30Z","ref":466,"user":"abdulrehmannadeem"}
+{"source":"github","type":"pr_open","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T18:20:58Z","ref":1253,"user":"rich-iannone"}
+{"source":"github","type":"comment","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T18:24:36Z","ref":1253,"user":"codecov[bot]"}
+{"source":"github","type":"pr_merge","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T18:51:44Z","ref":1253,"user":"rich-iannone"}
+{"source":"github","type":"pr_open","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T23:34:27Z","ref":1254,"user":"rich-iannone"}
+{"source":"github","type":"comment","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T23:37:05Z","ref":1254,"user":"codecov[bot]"}
+{"source":"github","type":"pr_merge","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-05T23:56:22Z","ref":1254,"user":"rich-iannone"}
