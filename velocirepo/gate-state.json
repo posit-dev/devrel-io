@@ -1,29 +1,25 @@
 {
   "findings": [
     {
-      "id": "202df5208a5c",
-      "check": "data.integrity",
-      "severity": "error",
-      "source": "github",
-      "project": "dbitest",
-      "target": "r-dbi/DBItest",
-      "key": "events duplicates added",
-      "message": "1 events stored twice (comment: 1) on 2026-12-05",
-      "paths": [
-        "events/github/dbitest/"
-      ],
-      "since": "2026-12-06"
-    },
-    {
-      "id": "2aea3b4265de",
+      "id": "15651ea26799",
       "check": "reconcile.totals",
       "severity": "warning",
       "source": "github",
-      "project": "tidymodels-org",
-      "target": "tidymodels/tidymodels.org",
+      "project": "positron",
+      "target": "posit-dev/positron",
       "key": "issue_open",
-      "message": "the API reports 3 issues opened, against 6 stored (duplicated data; tolerance 2)",
-      "since": "2026-12-06"
+      "message": "the API reports 170 issues opened, against 175 stored (duplicated data; tolerance 2)",
+      "since": "2026-12-07"
+    },
+    {
+      "id": "1b13ebbf5ab5",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "github",
+      "project": "ark",
+      "target": "posit-dev/ark",
+      "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
+      "since": "2026-12-07"
     },
     {
       "id": "2fbf203ffc75",
@@ -51,7 +47,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 21 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 22 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -114,7 +110,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 21 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 22 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
@@ -125,17 +121,6 @@
       "project": "dplyr",
       "target": "tidyverse/dplyr",
       "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
-      "since": "2026-12-06"
-    },
-    {
-      "id": "ab0845478c3c",
-      "check": "reconcile.totals",
-      "severity": "warning",
-      "source": "github",
-      "project": "assistant-feedback",
-      "target": "posit-dev/assistant-feedback",
-      "key": "issue_open",
-      "message": "the API reports 19 issues opened, against 14 stored (missing data; tolerance 2)",
       "since": "2026-12-06"
     },
     {
