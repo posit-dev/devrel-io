@@ -1,0 +1,6 @@
+{"source":"github","type":"pr_open","project_id":"rules","target":"tidymodels/rules","datetime":"2026-11-02T18:39:42Z","ref":99,"user":"topepo"}
+{"source":"github","type":"pr_merge","project_id":"rules","target":"tidymodels/rules","datetime":"2026-11-09T18:31:53Z","ref":99,"user":"topepo"}
+{"source":"github","type":"issue_open","project_id":"rules","target":"tidymodels/rules","datetime":"2026-11-25T17:17:49Z","ref":100,"user":"EmilHvitfeldt"}
+{"source":"github","type":"pr_open","project_id":"rules","target":"tidymodels/rules","datetime":"2026-11-30T16:50:47Z","ref":101,"user":"EmilHvitfeldt"}
+{"source":"github","type":"pr_merge","project_id":"rules","target":"tidymodels/rules","datetime":"2026-11-30T16:52:46Z","ref":101,"user":"EmilHvitfeldt"}
+{"source":"github","type":"issue_close","project_id":"rules","target":"tidymodels/rules","datetime":"2026-11-30T16:52:48Z","ref":100,"user":"EmilHvitfeldt"}

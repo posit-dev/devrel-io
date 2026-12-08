@@ -1,0 +1,13 @@
+{"source":"github","type":"pr_open","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-02T15:15:45Z","ref":465,"user":"topepo"}
+{"source":"github","type":"pr_merge","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-03T12:28:15Z","ref":465,"user":"topepo"}
+{"source":"github","type":"pr_open","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-09T14:02:46Z","ref":466,"user":"topepo"}
+{"source":"github","type":"pr_merge","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-09T16:11:31Z","ref":466,"user":"topepo"}
+{"source":"github","type":"pr_merge","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-09T19:17:16Z","ref":462,"user":"corybrunson"}
+{"source":"github","type":"pr_merge","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-10T16:38:29Z","ref":451,"user":"topepo"}
+{"source":"github","type":"issue_open","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-10T16:40:48Z","ref":467,"user":"hfrick"}
+{"source":"github","type":"comment","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-10T17:25:55Z","ref":467,"user":"hfrick"}
+{"source":"github","type":"pr_open","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-11T08:22:15Z","ref":468,"user":"hfrick"}
+{"source":"github","type":"pr_merge","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-11T09:33:10Z","ref":468,"user":"hfrick"}
+{"source":"github","type":"issue_close","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-11T09:33:11Z","ref":467,"user":"hfrick"}
+{"source":"github","type":"fork","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-27T08:49:17Z","user":"chenyangsu"}
+{"source":"github","type":"pr_open","project_id":"dials","target":"tidymodels/dials","datetime":"2026-11-27T09:29:32Z","ref":469,"user":"chenyangsu"}

@@ -1,0 +1,5 @@
+{"source":"github","type":"fork","project_id":"bookdown","target":"rstudio/bookdown","datetime":"2026-11-01T09:10:44Z","user":"muktoakash"}
+{"source":"github","type":"comment","project_id":"bookdown","target":"rstudio/bookdown","datetime":"2026-11-04T05:13:35Z","ref":1522,"user":"github-actions[bot]"}
+{"source":"github","type":"fork","project_id":"bookdown","target":"rstudio/bookdown","datetime":"2026-11-15T22:37:08Z","user":"Bilalabdulkadir"}
+{"source":"github","type":"pr_open","project_id":"bookdown","target":"rstudio/bookdown","datetime":"2026-11-30T17:08:44Z","ref":1528,"user":"cderv"}
+{"source":"github","type":"pr_merge","project_id":"bookdown","target":"rstudio/bookdown","datetime":"2026-11-30T18:33:38Z","ref":1528,"user":"cderv"}

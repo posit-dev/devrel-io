@@ -1,0 +1,17 @@
+{"source":"github","type":"pr_open","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-05T06:16:01Z","ref":506,"user":"dependabot"}
+{"source":"github","type":"pr_merge","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-05T12:51:52Z","ref":506,"user":"dependabot"}
+{"source":"github","type":"issue_open","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-05T14:09:53Z","ref":507,"user":"tdstein"}
+{"source":"github","type":"pr_open","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-05T14:18:48Z","ref":508,"user":"tdstein"}
+{"source":"github","type":"comment","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-05T14:19:22Z","ref":508,"user":"github-actions[bot]"}
+{"source":"github","type":"pr_merge","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-05T14:30:42Z","ref":508,"user":"tdstein"}
+{"source":"github","type":"issue_close","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-05T14:30:44Z","ref":507,"user":"tdstein"}
+{"source":"github","type":"issue_open","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-09T22:40:34Z","ref":509,"user":"posit-connect-projects"}
+{"source":"github","type":"pr_open","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-12T06:17:40Z","ref":510,"user":"dependabot"}
+{"source":"github","type":"pr_open","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-12T06:17:51Z","ref":511,"user":"dependabot"}
+{"source":"github","type":"pr_merge","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-12T13:58:03Z","ref":510,"user":"dependabot"}
+{"source":"github","type":"pr_merge","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-12T13:58:51Z","ref":511,"user":"dependabot"}
+{"source":"github","type":"pr_open","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-12T21:51:18Z","ref":512,"user":"mconflitti-pbc"}
+{"source":"github","type":"comment","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-12T21:51:51Z","ref":512,"user":"github-actions[bot]"}
+{"source":"github","type":"issue_open","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-13T15:36:28Z","ref":513,"user":"tdstein"}
+{"source":"github","type":"issue_open","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-13T15:39:07Z","ref":514,"user":"tdstein"}
+{"source":"github","type":"pr_open","project_id":"posit-sdk-py","target":"posit-dev/posit-sdk-py","datetime":"2026-11-19T06:15:59Z","ref":515,"user":"dependabot"}

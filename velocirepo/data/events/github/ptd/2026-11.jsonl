@@ -1,0 +1,14 @@
+{"source":"github","type":"issue_open","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-16T16:29:12Z","ref":380,"user":"dbkegley"}
+{"source":"github","type":"pr_open","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-20T18:00:02Z","ref":381,"user":"stevenolen"}
+{"source":"github","type":"comment","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-20T18:20:49Z","ref":381,"user":"claude[bot]"}
+{"source":"github","type":"comment","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-20T20:06:52Z","ref":381,"user":"stevenolen"}
+{"source":"github","type":"comment","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-20T20:07:08Z","ref":381,"user":"claude[bot]"}
+{"source":"github","type":"pr_merge","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-23T12:07:26Z","ref":375,"user":"stevenolen"}
+{"source":"github","type":"pr_merge","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-23T12:08:36Z","ref":376,"user":"stevenolen"}
+{"source":"github","type":"comment","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-25T15:16:52Z","ref":320,"user":"statik"}
+{"source":"github","type":"comment","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-25T15:17:12Z","ref":320,"user":"claude[bot]"}
+{"source":"github","type":"pr_merge","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-25T15:17:51Z","ref":381,"user":"stevenolen"}
+{"source":"github","type":"comment","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-25T18:17:01Z","ref":320,"user":"statik"}
+{"source":"github","type":"comment","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-25T18:17:19Z","ref":320,"user":"claude[bot]"}
+{"source":"github","type":"comment","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-30T22:07:26Z","ref":320,"user":"statik"}
+{"source":"github","type":"comment","project_id":"ptd","target":"posit-dev/ptd","datetime":"2026-11-30T22:07:46Z","ref":320,"user":"claude[bot]"}
