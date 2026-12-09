@@ -10,27 +10,24 @@
       "since": "2026-11-17"
     },
     {
+      "id": "44755e6f1c20",
+      "check": "reconcile.unavailable",
+      "severity": "warning",
+      "source": "github",
+      "project": "foot",
+      "target": "cak/foot",
+      "message": "no reference totals to compare with: the repository can't be searched",
+      "since": "2026-12-09"
+    },
+    {
       "id": "46440b11a94f",
       "check": "data.freshness",
       "severity": "warning",
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 23 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 24 days behind; the limit is 1",
       "since": "2026-11-17"
-    },
-    {
-      "id": "53d9df8577b3",
-      "check": "data.integrity",
-      "severity": "warning",
-      "source": "github",
-      "project": "connect-actions",
-      "key": "duplicate events/github/connect-actions/2026-11-02.jsonl",
-      "message": "duplicate: 2 times in events/github/connect-actions/2026-11-02.jsonl",
-      "paths": [
-        "events/github/connect-actions/2026-11-02.jsonl"
-      ],
-      "since": "2026-11-07"
     },
     {
       "id": "58c1234e8eaa",
@@ -59,29 +56,6 @@
       "since": "2026-12-06"
     },
     {
-      "id": "6aede4b017ce",
-      "check": "reconcile.unavailable",
-      "severity": "warning",
-      "source": "github",
-      "project": "elf",
-      "target": "cak/elf",
-      "message": "no reference totals to compare with: the repository can't be searched",
-      "since": "2026-12-08"
-    },
-    {
-      "id": "838343faa92c",
-      "check": "data.integrity",
-      "severity": "warning",
-      "source": "github",
-      "project": "rmariadb",
-      "key": "duplicate events/github/rmariadb/2026-11-29.jsonl",
-      "message": "line 248: duplicate of line 247",
-      "paths": [
-        "events/github/rmariadb/2026-11-29.jsonl"
-      ],
-      "since": "2026-11-30"
-    },
-    {
       "id": "877df53e6214",
       "check": "data.freshness",
       "severity": "warning",
@@ -89,21 +63,28 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 23 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 24 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
-      "id": "c87c1ecabc49",
-      "check": "data.integrity",
+      "id": "c5d772e91685",
+      "check": "data.volume",
       "severity": "warning",
       "source": "github",
-      "project": "connect-actions",
-      "key": "duplicate events/github/connect-actions/2026-11-09.jsonl",
-      "message": "line 4: duplicate of line 3",
-      "paths": [
-        "events/github/connect-actions/2026-11-09.jsonl"
-      ],
-      "since": "2026-11-10"
+      "project": "httr2",
+      "target": "r-lib/httr2",
+      "message": "no data for the last 3 days, while it had data on 21 of the 28 days before",
+      "since": "2026-12-09"
+    },
+    {
+      "id": "f34ec709f342",
+      "check": "reconcile.unavailable",
+      "severity": "warning",
+      "source": "github",
+      "project": "shinyfiles",
+      "target": "thomasp85/shinyFiles",
+      "message": "no reference totals to compare with: the repository can't be searched",
+      "since": "2026-12-09"
     }
   ]
 }

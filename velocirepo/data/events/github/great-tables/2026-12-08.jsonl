@@ -1,0 +1,4 @@
+{"source":"github","type":"pr_merge","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-08T15:58:12Z","ref":1252,"user":"LuisFigueroaG"}
+{"source":"github","type":"pr_open","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-08T17:33:30Z","ref":1264,"user":"rich-iannone"}
+{"source":"github","type":"comment","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-08T17:38:37Z","ref":1264,"user":"codecov[bot]"}
+{"source":"github","type":"pr_merge","project_id":"great-tables","target":"posit-dev/great-tables","datetime":"2026-12-08T18:00:42Z","ref":1264,"user":"rich-iannone"}

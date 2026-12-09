@@ -1,0 +1,14 @@
+{"source":"github","type":"pr_merge","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T00:52:40Z","ref":961,"user":"khusmann"}
+{"source":"github","type":"issue_close","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T00:54:24Z","ref":944,"user":"khusmann"}
+{"source":"github","type":"comment","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T00:54:24Z","ref":944,"user":"khusmann"}
+{"source":"github","type":"comment","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T00:59:17Z","ref":948,"user":"khusmann"}
+{"source":"github","type":"issue_close","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T00:59:18Z","ref":948,"user":"khusmann"}
+{"source":"github","type":"comment","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T00:59:20Z","ref":437,"user":"khusmann"}
+{"source":"github","type":"issue_close","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T00:59:21Z","ref":437,"user":"tnederlof"}
+{"source":"github","type":"pr_open","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T15:30:04Z","ref":1064,"user":"matt-urbina"}
+{"source":"github","type":"pr_open","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T16:08:09Z","ref":1065,"user":"michaelmayer2"}
+{"source":"github","type":"issue_open","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T16:09:38Z","ref":1066,"user":"michaelmayer2"}
+{"source":"github","type":"comment","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T16:31:44Z","ref":1065,"user":"michaelmayer2"}
+{"source":"github","type":"comment","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T17:07:19Z","ref":1061,"user":"leesahanders"}
+{"source":"github","type":"pr_merge","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T17:17:40Z","ref":1061,"user":"leesahanders"}
+{"source":"github","type":"pr_merge","project_id":"helm","target":"rstudio/helm","datetime":"2026-12-08T17:20:20Z","ref":982,"user":"jaygalvin"}
