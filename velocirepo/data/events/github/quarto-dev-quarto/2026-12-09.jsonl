@@ -1,0 +1,15 @@
+{"source":"github","type":"pr_open","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T04:54:27Z","ref":1264,"user":"dependabot"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T04:54:52Z","ref":1264,"user":"posit-snyk-bot"}
+{"source":"github","type":"pr_open","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T04:59:10Z","ref":1265,"user":"dependabot"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T04:59:29Z","ref":1265,"user":"posit-snyk-bot"}
+{"source":"github","type":"pr_open","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T04:59:50Z","ref":1266,"user":"dependabot"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T05:00:06Z","ref":1266,"user":"posit-snyk-bot"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T09:10:41Z","ref":1263,"user":"sadougu"}
+{"source":"github","type":"issue_open","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T09:21:08Z","ref":1267,"user":"sadougu"}
+{"source":"github","type":"pr_open","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T09:25:30Z","ref":1268,"user":"sadougu"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T09:25:51Z","ref":1268,"user":"posit-snyk-bot"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T09:35:29Z","ref":1263,"user":"sadougu"}
+{"source":"github","type":"pr_merge","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T16:52:56Z","ref":1264,"user":"dependabot"}
+{"source":"github","type":"pr_merge","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T17:09:59Z","ref":1266,"user":"dependabot"}
+{"source":"github","type":"pr_merge","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T17:27:27Z","ref":1265,"user":"dependabot"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-09T19:29:13Z","ref":1246,"user":"vezwork"}

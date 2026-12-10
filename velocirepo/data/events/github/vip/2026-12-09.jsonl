@@ -1,0 +1,14 @@
+{"source":"github","type":"pr_merge","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T18:25:51Z","ref":876,"user":"ian-flores"}
+{"source":"github","type":"issue_close","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T18:25:53Z","ref":875,"user":"samcofer"}
+{"source":"github","type":"comment","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T18:26:25Z","ref":876,"user":"github-actions[bot]"}
+{"source":"github","type":"pr_open","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T18:59:58Z","ref":877,"user":"ian-flores"}
+{"source":"github","type":"pr_open","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T19:54:12Z","ref":878,"user":"dependabot"}
+{"source":"github","type":"pr_open","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T19:56:34Z","ref":879,"user":"dependabot"}
+{"source":"github","type":"pr_merge","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T20:26:52Z","ref":877,"user":"ian-flores"}
+{"source":"github","type":"issue_close","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T20:26:54Z","ref":874,"user":"github-actions"}
+{"source":"github","type":"issue_close","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T20:26:54Z","ref":873,"user":"github-actions"}
+{"source":"github","type":"comment","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T20:27:17Z","ref":877,"user":"github-actions[bot]"}
+{"source":"github","type":"pr_open","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T21:08:35Z","ref":880,"user":"ian-flores"}
+{"source":"github","type":"pr_merge","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T23:18:01Z","ref":880,"user":"ian-flores"}
+{"source":"github","type":"issue_close","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T23:18:03Z","ref":868,"user":"samcofer"}
+{"source":"github","type":"comment","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-09T23:18:24Z","ref":880,"user":"github-actions[bot]"}

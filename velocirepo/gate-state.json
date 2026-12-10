@@ -1,6 +1,17 @@
 {
   "findings": [
     {
+      "id": "2aea3b4265de",
+      "check": "reconcile.totals",
+      "severity": "warning",
+      "source": "github",
+      "project": "tidymodels-org",
+      "target": "tidymodels/tidymodels.org",
+      "key": "issue_open",
+      "message": "the API reports 118 issues, against 129 stored (duplicated data; tolerance 9)",
+      "since": "2026-12-10"
+    },
+    {
       "id": "412d36e13ef3",
       "check": "fetch.failed",
       "severity": "error",
@@ -10,23 +21,13 @@
       "since": "2026-11-17"
     },
     {
-      "id": "44755e6f1c20",
-      "check": "reconcile.unavailable",
-      "severity": "warning",
-      "source": "github",
-      "project": "foot",
-      "target": "cak/foot",
-      "message": "no reference totals to compare with: the repository can't be searched",
-      "since": "2026-12-09"
-    },
-    {
       "id": "46440b11a94f",
       "check": "data.freshness",
       "severity": "warning",
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 24 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 25 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -63,7 +64,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 24 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 25 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
@@ -73,17 +74,7 @@
       "source": "github",
       "project": "httr2",
       "target": "r-lib/httr2",
-      "message": "no data for the last 3 days, while it had data on 21 of the 28 days before",
-      "since": "2026-12-09"
-    },
-    {
-      "id": "f34ec709f342",
-      "check": "reconcile.unavailable",
-      "severity": "warning",
-      "source": "github",
-      "project": "shinyfiles",
-      "target": "thomasp85/shinyFiles",
-      "message": "no reference totals to compare with: the repository can't be searched",
+      "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
       "since": "2026-12-09"
     }
   ]

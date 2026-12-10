@@ -1,0 +1,8 @@
+{"source":"github","type":"pr_merge","project_id":"rig","target":"r-lib/rig","datetime":"2026-12-09T09:33:17Z","ref":557,"user":"gaborcsardi"}
+{"source":"github","type":"pr_open","project_id":"rig","target":"r-lib/rig","datetime":"2026-12-09T11:05:47Z","ref":558,"user":"gaborcsardi"}
+{"source":"github","type":"comment","project_id":"rig","target":"r-lib/rig","datetime":"2026-12-09T11:09:41Z","ref":558,"user":"codecov[bot]"}
+{"source":"github","type":"comment","project_id":"rig","target":"r-lib/rig","datetime":"2026-12-09T11:39:52Z","ref":537,"user":"github-actions[bot]"}
+{"source":"github","type":"pr_open","project_id":"rig","target":"r-lib/rig","datetime":"2026-12-09T12:06:40Z","ref":559,"user":"gaborcsardi"}
+{"source":"github","type":"comment","project_id":"rig","target":"r-lib/rig","datetime":"2026-12-09T12:10:17Z","ref":559,"user":"codecov[bot]"}
+{"source":"github","type":"pr_merge","project_id":"rig","target":"r-lib/rig","datetime":"2026-12-09T12:37:41Z","ref":558,"user":"gaborcsardi"}
+{"source":"github","type":"pr_merge","project_id":"rig","target":"r-lib/rig","datetime":"2026-12-09T13:15:54Z","ref":559,"user":"gaborcsardi"}
