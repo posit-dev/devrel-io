@@ -1,0 +1,9 @@
+{"source":"github","type":"pr_merge","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-10T19:33:54Z","ref":867,"user":"ian-flores"}
+{"source":"github","type":"issue_close","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-10T19:33:55Z","ref":626,"user":"ian-flores"}
+{"source":"github","type":"comment","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-10T19:34:16Z","ref":867,"user":"github-actions[bot]"}
+{"source":"github","type":"issue_close","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-10T19:34:40Z","ref":616,"user":"ian-flores"}
+{"source":"github","type":"issue_close","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-10T19:34:47Z","ref":830,"user":"ian-flores"}
+{"source":"github","type":"issue_open","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-10T21:15:16Z","ref":881,"user":"ianpittwood"}
+{"source":"github","type":"pr_open","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-10T21:15:28Z","ref":882,"user":"ianpittwood"}
+{"source":"github","type":"pr_merge","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-10T22:11:15Z","ref":882,"user":"ianpittwood"}
+{"source":"github","type":"issue_close","project_id":"vip","target":"posit-dev/vip","datetime":"2026-12-10T22:11:16Z","ref":881,"user":"ianpittwood"}

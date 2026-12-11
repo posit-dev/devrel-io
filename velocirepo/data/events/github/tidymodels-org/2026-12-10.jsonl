@@ -1,0 +1,5 @@
+{"source":"github","type":"pr_open","project_id":"tidymodels-org","target":"tidymodels/tidymodels.org","datetime":"2026-12-10T03:11:18Z","ref":369,"user":"github-actions"}
+{"source":"github","type":"pr_merge","project_id":"tidymodels-org","target":"tidymodels/tidymodels.org","datetime":"2026-12-10T03:50:22Z","ref":369,"user":"github-actions"}
+{"source":"github","type":"comment","project_id":"tidymodels-org","target":"tidymodels/tidymodels.org","datetime":"2026-12-10T18:47:41Z","ref":365,"user":"EmilHvitfeldt"}
+{"source":"github","type":"pr_merge","project_id":"tidymodels-org","target":"tidymodels/tidymodels.org","datetime":"2026-12-10T18:47:58Z","ref":365,"user":"Przemysla1674"}
+{"source":"github","type":"issue_close","project_id":"tidymodels-org","target":"tidymodels/tidymodels.org","datetime":"2026-12-10T18:47:59Z","ref":302,"user":"MMJansen"}

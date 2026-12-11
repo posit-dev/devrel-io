@@ -1,0 +1,8 @@
+{"source":"github","type":"pr_open","project_id":"connectapi","target":"posit-dev/connectapi","datetime":"2026-12-10T21:36:11Z","ref":538,"user":"nealrichardson"}
+{"source":"github","type":"comment","project_id":"connectapi","target":"posit-dev/connectapi","datetime":"2026-12-10T21:41:55Z","ref":538,"user":"codecov-commenter"}
+{"source":"github","type":"comment","project_id":"connectapi","target":"posit-dev/connectapi","datetime":"2026-12-10T21:52:33Z","ref":538,"user":"nealrichardson"}
+{"source":"github","type":"pr_open","project_id":"connectapi","target":"posit-dev/connectapi","datetime":"2026-12-10T21:59:52Z","ref":539,"user":"nealrichardson"}
+{"source":"github","type":"comment","project_id":"connectapi","target":"posit-dev/connectapi","datetime":"2026-12-10T22:03:14Z","ref":539,"user":"codecov-commenter"}
+{"source":"github","type":"pr_merge","project_id":"connectapi","target":"posit-dev/connectapi","datetime":"2026-12-10T22:53:23Z","ref":539,"user":"nealrichardson"}
+{"source":"github","type":"issue_close","project_id":"connectapi","target":"posit-dev/connectapi","datetime":"2026-12-10T22:53:25Z","ref":537,"user":"nealrichardson"}
+{"source":"github","type":"pr_merge","project_id":"connectapi","target":"posit-dev/connectapi","datetime":"2026-12-10T22:53:42Z","ref":538,"user":"nealrichardson"}

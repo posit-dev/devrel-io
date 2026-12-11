@@ -1,0 +1,16 @@
+{"source":"github","type":"pr_merge","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T14:00:14Z","ref":1246,"user":"vezwork"}
+{"source":"github","type":"issue_close","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T14:38:08Z","ref":200,"user":"rkrug"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T14:38:08Z","ref":200,"user":"juliasilge"}
+{"source":"github","type":"issue_close","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T14:38:13Z","ref":8,"user":"boshek"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T14:38:13Z","ref":8,"user":"juliasilge"}
+{"source":"github","type":"issue_close","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T14:38:38Z","ref":897,"user":"juliasilge"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T14:38:38Z","ref":897,"user":"juliasilge"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T14:59:17Z","ref":897,"user":"cscheid"}
+{"source":"github","type":"pr_merge","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T19:39:17Z","ref":1268,"user":"sadougu"}
+{"source":"github","type":"issue_close","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T19:39:19Z","ref":1267,"user":"sadougu"}
+{"source":"github","type":"pr_open","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T19:40:47Z","ref":1269,"user":"vezwork"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T19:41:07Z","ref":1269,"user":"posit-snyk-bot"}
+{"source":"github","type":"pr_merge","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T19:45:18Z","ref":1269,"user":"vezwork"}
+{"source":"github","type":"pr_open","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T20:32:01Z","ref":1270,"user":"vezwork"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T20:32:18Z","ref":1270,"user":"posit-snyk-bot"}
+{"source":"github","type":"pr_merge","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-10T20:32:29Z","ref":1270,"user":"vezwork"}
