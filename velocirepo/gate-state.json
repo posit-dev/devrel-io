@@ -12,6 +12,16 @@
       "since": "2026-12-10"
     },
     {
+      "id": "2f4aee441e95",
+      "check": "reconcile.unavailable",
+      "severity": "warning",
+      "source": "github",
+      "project": "yamark",
+      "target": "t-kalinowski/yamark",
+      "message": "no reference totals to compare with: the repository can't be searched",
+      "since": "2026-12-12"
+    },
+    {
       "id": "412d36e13ef3",
       "check": "fetch.failed",
       "severity": "error",
@@ -27,7 +37,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 26 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 27 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -44,20 +54,6 @@
       "since": "2026-12-02"
     },
     {
-      "id": "58d9250432bc",
-      "check": "data.integrity",
-      "severity": "error",
-      "source": "github",
-      "project": "open-source-website",
-      "target": "posit-dev/open-source-website",
-      "key": "events duplicates added",
-      "message": "1 events stored twice (comment: 1) on 2026-12-10",
-      "paths": [
-        "events/github/open-source-website/"
-      ],
-      "since": "2026-12-11"
-    },
-    {
       "id": "5b1b74e01ea5",
       "check": "data.integrity",
       "severity": "warning",
@@ -71,17 +67,6 @@
       "since": "2026-12-06"
     },
     {
-      "id": "82f413fd7481",
-      "check": "reconcile.totals",
-      "severity": "warning",
-      "source": "github",
-      "project": "posit-sdk-py",
-      "target": "posit-dev/posit-sdk-py",
-      "key": "pr_open",
-      "message": "the API reports 375 pull requests, against 357 stored (missing data; tolerance 11)",
-      "since": "2026-12-11"
-    },
-    {
       "id": "877df53e6214",
       "check": "data.freshness",
       "severity": "warning",
@@ -89,18 +74,8 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 26 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 27 days behind; the limit is 2",
       "since": "2026-11-18"
-    },
-    {
-      "id": "98db71f1a0b5",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "github",
-      "project": "mcp-repl",
-      "target": "posit-dev/mcp-console",
-      "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
-      "since": "2026-12-11"
     },
     {
       "id": "d7475e3f9f2a",
@@ -113,27 +88,6 @@
       "paths": [
         "events/github/open-source-website/2026-12-10.jsonl"
       ],
-      "since": "2026-12-11"
-    },
-    {
-      "id": "da58f928982f",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "github",
-      "project": "assistant-feedback",
-      "target": "posit-dev/assistant-feedback",
-      "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
-      "since": "2026-12-11"
-    },
-    {
-      "id": "e371803b6808",
-      "check": "reconcile.totals",
-      "severity": "warning",
-      "source": "github",
-      "project": "posit-sdk-py",
-      "target": "posit-dev/posit-sdk-py",
-      "key": "pr_merge",
-      "message": "the API reports 296 merged pull requests, against 279 stored (missing data; tolerance 11)",
       "since": "2026-12-11"
     }
   ]

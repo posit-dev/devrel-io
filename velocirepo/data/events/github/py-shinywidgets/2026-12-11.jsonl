@@ -1,0 +1,4 @@
+{"source":"github","type":"pr_open","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-11T18:58:38Z","ref":555,"user":"cpsievert"}
+{"source":"github","type":"comment","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-11T18:58:46Z","ref":555,"user":"netlify[bot]"}
+{"source":"github","type":"pr_merge","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-11T18:59:46Z","ref":555,"user":"cpsievert"}
+{"source":"github","type":"comment","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-11T19:01:45Z","ref":555,"user":"github-actions[bot]"}
