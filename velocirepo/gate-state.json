@@ -1,6 +1,17 @@
 {
   "findings": [
     {
+      "id": "15651ea26799",
+      "check": "reconcile.totals",
+      "severity": "warning",
+      "source": "github",
+      "project": "positron",
+      "target": "posit-dev/positron",
+      "key": "issue_open",
+      "message": "the API reports 170 issues opened, against 175 stored (duplicated data; tolerance 2)",
+      "since": "2026-12-14"
+    },
+    {
       "id": "2aea3b4265de",
       "check": "reconcile.totals",
       "severity": "warning",
@@ -27,7 +38,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 28 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 29 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -64,19 +75,19 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 28 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 29 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
-      "id": "ab0845478c3c",
+      "id": "90dcd7bf7032",
       "check": "reconcile.totals",
       "severity": "warning",
       "source": "github",
-      "project": "assistant-feedback",
-      "target": "posit-dev/assistant-feedback",
+      "project": "quarto-gallery",
+      "target": "quarto-dev/quarto-gallery",
       "key": "issue_open",
-      "message": "the API reports 19 issues opened, against 14 stored (missing data; tolerance 2)",
-      "since": "2026-12-13"
+      "message": "the API reports 0 issues, against 6 stored (duplicated data; tolerance 5)",
+      "since": "2026-12-14"
     },
     {
       "id": "d7475e3f9f2a",

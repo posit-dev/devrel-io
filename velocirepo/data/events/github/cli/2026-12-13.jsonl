@@ -1,0 +1,7 @@
+{"source":"github","type":"fork","project_id":"cli","target":"r-lib/cli","datetime":"2026-12-13T00:05:57Z","user":"M-Colley"}
+{"source":"github","type":"pr_open","project_id":"cli","target":"r-lib/cli","datetime":"2026-12-13T00:50:42Z","ref":864,"user":"M-Colley"}
+{"source":"github","type":"pr_open","project_id":"cli","target":"r-lib/cli","datetime":"2026-12-13T00:50:45Z","ref":865,"user":"M-Colley"}
+{"source":"github","type":"pr_open","project_id":"cli","target":"r-lib/cli","datetime":"2026-12-13T00:50:47Z","ref":866,"user":"M-Colley"}
+{"source":"github","type":"pr_merge","project_id":"cli","target":"r-lib/cli","datetime":"2026-12-13T09:10:31Z","ref":864,"user":"M-Colley"}
+{"source":"github","type":"issue_close","project_id":"cli","target":"r-lib/cli","datetime":"2026-12-13T09:10:32Z","ref":650,"user":"aquasync"}
+{"source":"github","type":"comment","project_id":"cli","target":"r-lib/cli","datetime":"2026-12-13T09:10:37Z","ref":864,"user":"gaborcsardi"}
