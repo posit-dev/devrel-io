@@ -1,0 +1,5 @@
+{"source":"github","type":"issue_open","project_id":"bigrquery","target":"r-dbi/bigrquery","datetime":"2026-12-14T20:43:01Z","ref":712,"user":"hadley"}
+{"source":"github","type":"comment","project_id":"bigrquery","target":"r-dbi/bigrquery","datetime":"2026-12-14T21:05:46Z","ref":626,"user":"hadley"}
+{"source":"github","type":"pr_merge","project_id":"bigrquery","target":"r-dbi/bigrquery","datetime":"2026-12-14T21:41:14Z","ref":694,"user":"MichaelChirico"}
+{"source":"github","type":"issue_close","project_id":"bigrquery","target":"r-dbi/bigrquery","datetime":"2026-12-14T21:41:15Z","ref":712,"user":"hadley"}
+{"source":"github","type":"issue_open","project_id":"bigrquery","target":"r-dbi/bigrquery","datetime":"2026-12-14T22:05:40Z","ref":713,"user":"hadley"}

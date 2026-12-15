@@ -1,17 +1,6 @@
 {
   "findings": [
     {
-      "id": "15651ea26799",
-      "check": "reconcile.totals",
-      "severity": "warning",
-      "source": "github",
-      "project": "positron",
-      "target": "posit-dev/positron",
-      "key": "issue_open",
-      "message": "the API reports 170 issues opened, against 175 stored (duplicated data; tolerance 2)",
-      "since": "2026-12-14"
-    },
-    {
       "id": "2aea3b4265de",
       "check": "reconcile.totals",
       "severity": "warning",
@@ -38,7 +27,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 29 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 30 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -68,6 +57,27 @@
       "since": "2026-12-06"
     },
     {
+      "id": "6aede4b017ce",
+      "check": "reconcile.unavailable",
+      "severity": "warning",
+      "source": "github",
+      "project": "elf",
+      "target": "cak/elf",
+      "message": "no reference totals to compare with: the repository can't be searched",
+      "since": "2026-12-15"
+    },
+    {
+      "id": "7e64083b3aed",
+      "check": "reconcile.totals",
+      "severity": "warning",
+      "source": "github",
+      "project": "biocohort",
+      "target": "samuelbharti/biocohort",
+      "key": "pr_open",
+      "message": "the API reports 99 pull requests, against 82 stored (missing data; tolerance 5)",
+      "since": "2026-12-15"
+    },
+    {
       "id": "877df53e6214",
       "check": "data.freshness",
       "severity": "warning",
@@ -75,7 +85,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 29 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 30 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
@@ -88,6 +98,17 @@
       "key": "issue_open",
       "message": "the API reports 0 issues, against 6 stored (duplicated data; tolerance 5)",
       "since": "2026-12-14"
+    },
+    {
+      "id": "b86a83044bee",
+      "check": "reconcile.totals",
+      "severity": "warning",
+      "source": "github",
+      "project": "biohttp",
+      "target": "samuelbharti/biohttp",
+      "key": "issue_open",
+      "message": "the API reports 19 issues, against 4 stored (missing data; tolerance 7)",
+      "since": "2026-12-15"
     },
     {
       "id": "d7475e3f9f2a",

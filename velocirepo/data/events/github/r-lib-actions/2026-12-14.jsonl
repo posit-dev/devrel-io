@@ -1,0 +1,7 @@
+{"source":"github","type":"comment","project_id":"r-lib-actions","target":"r-lib/actions","datetime":"2026-12-14T10:00:34Z","ref":1129,"user":"andrey-khropov"}
+{"source":"github","type":"issue_close","project_id":"r-lib-actions","target":"r-lib/actions","datetime":"2026-12-14T10:45:34Z","ref":1129,"user":"eitsupi"}
+{"source":"github","type":"comment","project_id":"r-lib-actions","target":"r-lib/actions","datetime":"2026-12-14T10:48:14Z","ref":1129,"user":"gaborcsardi"}
+{"source":"github","type":"comment","project_id":"r-lib-actions","target":"r-lib/actions","datetime":"2026-12-14T10:54:43Z","ref":1129,"user":"gaborcsardi"}
+{"source":"github","type":"pr_open","project_id":"r-lib-actions","target":"r-lib/actions","datetime":"2026-12-14T11:45:05Z","ref":1130,"user":"gaborcsardi"}
+{"source":"github","type":"comment","project_id":"r-lib-actions","target":"r-lib/actions","datetime":"2026-12-14T11:47:19Z","ref":1130,"user":"codecov[bot]"}
+{"source":"github","type":"pr_merge","project_id":"r-lib-actions","target":"r-lib/actions","datetime":"2026-12-14T13:06:05Z","ref":1130,"user":"gaborcsardi"}
