@@ -27,7 +27,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 32 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 33 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -79,6 +79,16 @@
       "since": "2026-12-06"
     },
     {
+      "id": "5bc359f0f5f3",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "github",
+      "project": "quarto-web",
+      "target": "quarto-dev/quarto-web",
+      "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
+      "since": "2026-12-18"
+    },
+    {
       "id": "877df53e6214",
       "check": "data.freshness",
       "severity": "warning",
@@ -86,7 +96,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 32 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 33 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
@@ -99,16 +109,6 @@
       "key": "issue_open",
       "message": "the API reports 0 issues, against 6 stored (duplicated data; tolerance 5)",
       "since": "2026-12-14"
-    },
-    {
-      "id": "c9b8e7de89b7",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "github",
-      "project": "ggplot2",
-      "target": "tidyverse/ggplot2",
-      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
-      "since": "2026-12-17"
     },
     {
       "id": "d7475e3f9f2a",
