@@ -1,0 +1,15 @@
+{"source":"github","type":"fork","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T07:10:19Z","user":"greglum"}
+{"source":"github","type":"pr_open","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T08:09:36Z","ref":875,"user":"greglum"}
+{"source":"github","type":"pr_merge","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T14:29:35Z","ref":875,"user":"greglum"}
+{"source":"github","type":"comment","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T14:29:36Z","ref":875,"user":"hadley"}
+{"source":"github","type":"pr_merge","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T15:13:08Z","ref":833,"user":"hadley"}
+{"source":"github","type":"issue_open","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T15:33:22Z","ref":876,"user":"greglum"}
+{"source":"github","type":"issue_close","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T15:42:39Z","ref":796,"user":"vthanik"}
+{"source":"github","type":"pr_open","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T15:45:35Z","ref":877,"user":"hadley"}
+{"source":"github","type":"comment","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T16:01:04Z","ref":876,"user":"hadley"}
+{"source":"github","type":"pr_merge","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T16:01:26Z","ref":877,"user":"hadley"}
+{"source":"github","type":"issue_open","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T16:20:54Z","ref":878,"user":"hadley"}
+{"source":"github","type":"pr_open","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T17:51:58Z","ref":879,"user":"greglum"}
+{"source":"github","type":"comment","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T17:55:25Z","ref":879,"user":"hadley"}
+{"source":"github","type":"comment","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T17:56:03Z","ref":879,"user":"hadley"}
+{"source":"github","type":"comment","project_id":"haven","target":"tidyverse/haven","datetime":"2026-12-18T17:59:43Z","ref":879,"user":"hadley"}

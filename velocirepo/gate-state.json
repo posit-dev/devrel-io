@@ -12,6 +12,16 @@
       "since": "2026-12-10"
     },
     {
+      "id": "2f4aee441e95",
+      "check": "reconcile.unavailable",
+      "severity": "warning",
+      "source": "github",
+      "project": "yamark",
+      "target": "t-kalinowski/yamark",
+      "message": "no reference totals to compare with: the repository can't be searched",
+      "since": "2026-12-19"
+    },
+    {
       "id": "412d36e13ef3",
       "check": "fetch.failed",
       "severity": "error",
@@ -27,7 +37,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 33 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 34 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -66,6 +76,20 @@
       "since": "2026-12-02"
     },
     {
+      "id": "599ca9a58efd",
+      "check": "data.integrity",
+      "severity": "error",
+      "source": "github",
+      "project": "py-shinywidgets",
+      "target": "posit-dev/py-shinywidgets",
+      "key": "events duplicates added",
+      "message": "1 events stored twice (comment: 1) on 2026-12-18",
+      "paths": [
+        "events/github/py-shinywidgets/"
+      ],
+      "since": "2026-12-19"
+    },
+    {
       "id": "5b1b74e01ea5",
       "check": "data.integrity",
       "severity": "warning",
@@ -79,16 +103,6 @@
       "since": "2026-12-06"
     },
     {
-      "id": "5bc359f0f5f3",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "github",
-      "project": "quarto-web",
-      "target": "quarto-dev/quarto-web",
-      "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
-      "since": "2026-12-18"
-    },
-    {
       "id": "877df53e6214",
       "check": "data.freshness",
       "severity": "warning",
@@ -96,7 +110,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 33 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 34 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
@@ -122,6 +136,19 @@
         "events/github/open-source-website/2026-12-10.jsonl"
       ],
       "since": "2026-12-11"
+    },
+    {
+      "id": "fcb5d1214d8d",
+      "check": "data.integrity",
+      "severity": "warning",
+      "source": "github",
+      "project": "py-shinywidgets",
+      "key": "duplicate events/github/py-shinywidgets/2026-12-18.jsonl",
+      "message": "line 6: duplicate of line 5",
+      "paths": [
+        "events/github/py-shinywidgets/2026-12-18.jsonl"
+      ],
+      "since": "2026-12-19"
     }
   ]
 }
