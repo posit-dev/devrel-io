@@ -1,0 +1,3 @@
+{"source":"github","type":"fork","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-20T19:20:06Z","user":"112345brian"}
+{"source":"github","type":"pr_open","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-20T19:20:14Z","ref":1276,"user":"112345brian"}
+{"source":"github","type":"comment","project_id":"quarto-dev-quarto","target":"quarto-dev/quarto","datetime":"2026-12-20T19:20:29Z","ref":1276,"user":"posit-snyk-bot"}

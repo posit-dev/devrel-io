@@ -1,6 +1,17 @@
 {
   "findings": [
     {
+      "id": "15651ea26799",
+      "check": "reconcile.totals",
+      "severity": "warning",
+      "source": "github",
+      "project": "positron",
+      "target": "posit-dev/positron",
+      "key": "issue_open",
+      "message": "the API reports 170 issues opened, against 175 stored (duplicated data; tolerance 2)",
+      "since": "2026-12-21"
+    },
+    {
       "id": "2aea3b4265de",
       "check": "reconcile.totals",
       "severity": "warning",
@@ -10,17 +21,6 @@
       "key": "issue_open",
       "message": "the API reports 118 issues, against 129 stored (duplicated data; tolerance 9)",
       "since": "2026-12-10"
-    },
-    {
-      "id": "3caa88a75ad6",
-      "check": "reconcile.totals",
-      "severity": "warning",
-      "source": "github",
-      "project": "quarto-web",
-      "target": "quarto-dev/quarto-web",
-      "key": "pr_open",
-      "message": "the API reports 43 pull requests opened, against 46 stored (duplicated data; tolerance 2)",
-      "since": "2026-12-20"
     },
     {
       "id": "412d36e13ef3",
@@ -38,7 +38,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 35 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 36 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -90,16 +90,6 @@
       "since": "2026-12-06"
     },
     {
-      "id": "8372f8797ef6",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "github",
-      "project": "quarto-dev-quarto",
-      "target": "quarto-dev/quarto",
-      "message": "no data for the last 3 days, while it had data on 22 of the 28 days before",
-      "since": "2026-12-20"
-    },
-    {
       "id": "877df53e6214",
       "check": "data.freshness",
       "severity": "warning",
@@ -107,8 +97,21 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 35 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 36 days behind; the limit is 2",
       "since": "2026-11-18"
+    },
+    {
+      "id": "8b63c82fa481",
+      "check": "data.integrity",
+      "severity": "warning",
+      "source": "github",
+      "project": "dbi",
+      "key": "duplicate events/github/dbi/2026-12-20.jsonl",
+      "message": "line 10: duplicate of line 9",
+      "paths": [
+        "events/github/dbi/2026-12-20.jsonl"
+      ],
+      "since": "2026-12-21"
     },
     {
       "id": "90dcd7bf7032",
@@ -122,15 +125,28 @@
       "since": "2026-12-14"
     },
     {
-      "id": "ab0845478c3c",
-      "check": "reconcile.totals",
-      "severity": "warning",
+      "id": "b10bcc6cb629",
+      "check": "data.integrity",
+      "severity": "error",
       "source": "github",
-      "project": "assistant-feedback",
-      "target": "posit-dev/assistant-feedback",
-      "key": "issue_open",
-      "message": "the API reports 19 issues opened, against 14 stored (missing data; tolerance 2)",
-      "since": "2026-12-20"
+      "project": "dbi",
+      "target": "r-dbi/DBI",
+      "key": "events duplicates added",
+      "message": "1 events stored twice (comment: 1) on 2026-12-20",
+      "paths": [
+        "events/github/dbi/"
+      ],
+      "since": "2026-12-21"
+    },
+    {
+      "id": "ba7250928bde",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "plausible",
+      "project": "coro",
+      "target": "coro.r-lib.org",
+      "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
+      "since": "2026-12-21"
     },
     {
       "id": "d7475e3f9f2a",
