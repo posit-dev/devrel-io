@@ -1,17 +1,6 @@
 {
   "findings": [
     {
-      "id": "15651ea26799",
-      "check": "reconcile.totals",
-      "severity": "warning",
-      "source": "github",
-      "project": "positron",
-      "target": "posit-dev/positron",
-      "key": "issue_open",
-      "message": "the API reports 170 issues opened, against 175 stored (duplicated data; tolerance 2)",
-      "since": "2026-12-21"
-    },
-    {
       "id": "2aea3b4265de",
       "check": "reconcile.totals",
       "severity": "warning",
@@ -38,7 +27,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 36 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 37 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -90,6 +79,16 @@
       "since": "2026-12-06"
     },
     {
+      "id": "6aede4b017ce",
+      "check": "reconcile.unavailable",
+      "severity": "warning",
+      "source": "github",
+      "project": "elf",
+      "target": "cak/elf",
+      "message": "no reference totals to compare with: the repository can't be searched",
+      "since": "2026-12-22"
+    },
+    {
       "id": "877df53e6214",
       "check": "data.freshness",
       "severity": "warning",
@@ -97,7 +96,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 36 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 37 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
@@ -123,30 +122,6 @@
       "key": "issue_open",
       "message": "the API reports 0 issues, against 6 stored (duplicated data; tolerance 5)",
       "since": "2026-12-14"
-    },
-    {
-      "id": "b10bcc6cb629",
-      "check": "data.integrity",
-      "severity": "error",
-      "source": "github",
-      "project": "dbi",
-      "target": "r-dbi/DBI",
-      "key": "events duplicates added",
-      "message": "1 events stored twice (comment: 1) on 2026-12-20",
-      "paths": [
-        "events/github/dbi/"
-      ],
-      "since": "2026-12-21"
-    },
-    {
-      "id": "ba7250928bde",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "plausible",
-      "project": "coro",
-      "target": "coro.r-lib.org",
-      "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
-      "since": "2026-12-21"
     },
     {
       "id": "d7475e3f9f2a",

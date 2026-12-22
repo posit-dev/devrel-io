@@ -1,0 +1,12 @@
+{"source":"github","type":"pr_open","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T16:06:02Z","ref":562,"user":"schloerke"}
+{"source":"github","type":"comment","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T16:06:11Z","ref":562,"user":"netlify[bot]"}
+{"source":"github","type":"comment","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T16:09:32Z","ref":562,"user":"github-actions[bot]"}
+{"source":"github","type":"pr_merge","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T16:23:14Z","ref":562,"user":"schloerke"}
+{"source":"github","type":"pr_open","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T16:41:03Z","ref":563,"user":"schloerke"}
+{"source":"github","type":"comment","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T16:41:16Z","ref":563,"user":"netlify[bot]"}
+{"source":"github","type":"comment","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T16:44:52Z","ref":563,"user":"github-actions[bot]"}
+{"source":"github","type":"comment","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T16:56:43Z","ref":560,"user":"schloerke"}
+{"source":"github","type":"issue_close","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T16:56:44Z","ref":560,"user":"schloerke"}
+{"source":"github","type":"pr_merge","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T17:03:06Z","ref":563,"user":"schloerke"}
+{"source":"github","type":"pr_merge","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T23:22:45Z","ref":554,"user":"cpsievert"}
+{"source":"github","type":"issue_close","project_id":"py-shinywidgets","target":"posit-dev/py-shinywidgets","datetime":"2026-12-21T23:22:46Z","ref":547,"user":"cpsievert"}

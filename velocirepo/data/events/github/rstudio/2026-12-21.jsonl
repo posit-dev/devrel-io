@@ -1,0 +1,13 @@
+{"source":"github","type":"pr_open","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T16:27:08Z","ref":20077,"user":"ian-flores"}
+{"source":"github","type":"comment","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T17:38:47Z","ref":20077,"user":"github-actions[bot]"}
+{"source":"github","type":"pr_merge","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T19:04:19Z","ref":20074,"user":"kevinushey"}
+{"source":"github","type":"issue_close","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T19:04:20Z","ref":20073,"user":"kevinushey"}
+{"source":"github","type":"pr_merge","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T19:07:34Z","ref":20076,"user":"gtritchie"}
+{"source":"github","type":"pr_merge","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T19:08:39Z","ref":20066,"user":"gtritchie"}
+{"source":"github","type":"pr_open","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T21:07:33Z","ref":20078,"user":"workbench-ide-release"}
+{"source":"github","type":"pr_merge","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T21:16:03Z","ref":20078,"user":"workbench-ide-release"}
+{"source":"github","type":"issue_open","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T21:16:43Z","ref":20079,"user":"aaronball85"}
+{"source":"github","type":"pr_merge","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T22:42:32Z","ref":20011,"user":"kevinushey"}
+{"source":"github","type":"issue_close","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T22:42:33Z","ref":20010,"user":"ronblum"}
+{"source":"github","type":"pr_merge","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T23:51:45Z","ref":20021,"user":"kevinushey"}
+{"source":"github","type":"issue_close","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-21T23:51:46Z","ref":20015,"user":"ronblum"}
