@@ -1,0 +1,15 @@
+{"source":"github","type":"comment","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T13:37:24Z","ref":4524,"user":"nealrichardson"}
+{"source":"github","type":"pr_merge","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T13:37:32Z","ref":4524,"user":"nealrichardson"}
+{"source":"github","type":"issue_close","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T13:37:33Z","ref":3344,"user":"nealrichardson"}
+{"source":"github","type":"issue_open","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T14:29:47Z","ref":4557,"user":"nealrichardson"}
+{"source":"github","type":"comment","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T14:30:53Z","ref":4548,"user":"nealrichardson"}
+{"source":"github","type":"pr_merge","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T14:40:26Z","ref":4545,"user":"dependabot"}
+{"source":"github","type":"pr_merge","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T14:41:27Z","ref":4543,"user":"dependabot"}
+{"source":"github","type":"pr_merge","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T14:41:42Z","ref":4542,"user":"dependabot"}
+{"source":"github","type":"pr_open","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T14:41:55Z","ref":4558,"user":"dependabot"}
+{"source":"github","type":"pr_merge","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T14:41:59Z","ref":4544,"user":"dependabot"}
+{"source":"github","type":"comment","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T14:42:18Z","ref":4558,"user":"posit-snyk-bot"}
+{"source":"github","type":"pr_merge","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T14:42:57Z","ref":4516,"user":"dependabot"}
+{"source":"github","type":"comment","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T16:16:56Z","ref":4531,"user":"nealrichardson"}
+{"source":"github","type":"pr_merge","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T16:17:10Z","ref":4531,"user":"dependabot"}
+{"source":"github","type":"pr_merge","project_id":"publisher","target":"posit-dev/publisher","datetime":"2026-12-23T16:17:31Z","ref":4558,"user":"dependabot"}

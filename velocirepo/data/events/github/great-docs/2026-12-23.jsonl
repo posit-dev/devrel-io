@@ -1,0 +1,12 @@
+{"source":"github","type":"issue_open","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T01:58:58Z","ref":899,"user":"mikeckennedy"}
+{"source":"github","type":"pr_open","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T01:59:00Z","ref":900,"user":"mikeckennedy"}
+{"source":"github","type":"pr_open","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T02:09:41Z","ref":901,"user":"mikeckennedy"}
+{"source":"github","type":"pr_merge","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T16:48:34Z","ref":900,"user":"mikeckennedy"}
+{"source":"github","type":"issue_close","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T16:48:35Z","ref":899,"user":"mikeckennedy"}
+{"source":"github","type":"pr_merge","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T16:54:42Z","ref":901,"user":"mikeckennedy"}
+{"source":"github","type":"comment","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T17:13:38Z","ref":901,"user":"mikeckennedy"}
+{"source":"github","type":"comment","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T17:14:33Z","ref":900,"user":"mikeckennedy"}
+{"source":"github","type":"comment","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T17:50:08Z","ref":901,"user":"rich-iannone"}
+{"source":"github","type":"pr_open","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T20:48:05Z","ref":902,"user":"rich-iannone"}
+{"source":"github","type":"comment","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T21:06:13Z","ref":902,"user":"github-actions[bot]"}
+{"source":"github","type":"pr_merge","project_id":"great-docs","target":"posit-dev/great-docs","datetime":"2026-12-23T21:15:32Z","ref":902,"user":"rich-iannone"}

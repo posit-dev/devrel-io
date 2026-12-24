@@ -1,0 +1,7 @@
+{"source":"github","type":"fork","project_id":"reticulate","target":"rstudio/reticulate","datetime":"2026-12-23T06:18:34Z","user":"greglum"}
+{"source":"github","type":"pr_open","project_id":"reticulate","target":"rstudio/reticulate","datetime":"2026-12-23T06:18:56Z","ref":1967,"user":"greglum"}
+{"source":"github","type":"pr_merge","project_id":"reticulate","target":"rstudio/reticulate","datetime":"2026-12-23T15:45:12Z","ref":1967,"user":"greglum"}
+{"source":"github","type":"issue_close","project_id":"reticulate","target":"rstudio/reticulate","datetime":"2026-12-23T15:45:13Z","ref":460,"user":"euklid321"}
+{"source":"github","type":"pr_open","project_id":"reticulate","target":"rstudio/reticulate","datetime":"2026-12-23T17:02:55Z","ref":1968,"user":"greglum"}
+{"source":"github","type":"pr_open","project_id":"reticulate","target":"rstudio/reticulate","datetime":"2026-12-23T17:17:32Z","ref":1969,"user":"t-kalinowski"}
+{"source":"github","type":"comment","project_id":"reticulate","target":"rstudio/reticulate","datetime":"2026-12-23T17:17:34Z","ref":1969,"user":"t-kalinowski"}

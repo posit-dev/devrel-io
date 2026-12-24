@@ -1,0 +1,5 @@
+{"source":"github","type":"pr_open","project_id":"evaluate","target":"r-lib/evaluate","datetime":"2026-12-23T14:21:26Z","ref":256,"user":"hadley"}
+{"source":"github","type":"pr_merge","project_id":"evaluate","target":"r-lib/evaluate","datetime":"2026-12-23T14:46:02Z","ref":254,"user":"jeroenjanssens"}
+{"source":"github","type":"comment","project_id":"evaluate","target":"r-lib/evaluate","datetime":"2026-12-23T19:08:35Z","ref":256,"user":"hadley"}
+{"source":"github","type":"comment","project_id":"evaluate","target":"r-lib/evaluate","datetime":"2026-12-23T19:21:35Z","ref":256,"user":"gaborcsardi"}
+{"source":"github","type":"comment","project_id":"evaluate","target":"r-lib/evaluate","datetime":"2026-12-23T23:01:58Z","ref":256,"user":"hadley"}

@@ -1,0 +1,5 @@
+{"source":"github","type":"fork","project_id":"r4ds","target":"hadley/r4ds","datetime":"2026-12-23T06:07:41Z","user":"the-rocket-potent"}
+{"source":"github","type":"issue_close","project_id":"r4ds","target":"hadley/r4ds","datetime":"2026-12-23T13:51:56Z","ref":1612,"user":"youngwoos"}
+{"source":"github","type":"issue_close","project_id":"r4ds","target":"hadley/r4ds","datetime":"2026-12-23T13:59:28Z","ref":1700,"user":"florisvdh"}
+{"source":"github","type":"pr_merge","project_id":"r4ds","target":"hadley/r4ds","datetime":"2026-12-23T23:06:37Z","ref":1816,"user":"lpmi-13"}
+{"source":"github","type":"comment","project_id":"r4ds","target":"hadley/r4ds","datetime":"2026-12-23T23:06:41Z","ref":1816,"user":"hadley"}

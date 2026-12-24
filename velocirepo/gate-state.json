@@ -1,6 +1,16 @@
 {
   "findings": [
     {
+      "id": "1d2922991916",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "github",
+      "project": "shiny-python",
+      "target": "posit-dev/py-shiny",
+      "message": "no data for the last 3 days, while it had data on 25 of the 28 days before",
+      "since": "2026-12-24"
+    },
+    {
       "id": "2aea3b4265de",
       "check": "reconcile.totals",
       "severity": "warning",
@@ -21,24 +31,24 @@
       "since": "2026-11-17"
     },
     {
-      "id": "44755e6f1c20",
-      "check": "reconcile.unavailable",
-      "severity": "warning",
-      "source": "github",
-      "project": "foot",
-      "target": "cak/foot",
-      "message": "no reference totals to compare with: the repository can't be searched",
-      "since": "2026-12-23"
-    },
-    {
       "id": "46440b11a94f",
       "check": "data.freshness",
       "severity": "warning",
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 38 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 39 days behind; the limit is 1",
       "since": "2026-11-17"
+    },
+    {
+      "id": "4bba1ac602b4",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "plausible",
+      "project": "bit64",
+      "target": "bit64.r-lib.org",
+      "message": "no data for the last 3 days, while it had data on 22 of the 28 days before",
+      "since": "2026-12-24"
     },
     {
       "id": "51ec3f414a58",
@@ -96,7 +106,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 38 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 39 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
@@ -113,16 +123,6 @@
       "since": "2026-12-21"
     },
     {
-      "id": "8b8b861ccb54",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "github",
-      "project": "great-docs",
-      "target": "posit-dev/great-docs",
-      "message": "no data for the last 3 days, while it had data on 20 of the 28 days before",
-      "since": "2026-12-23"
-    },
-    {
       "id": "90dcd7bf7032",
       "check": "reconcile.totals",
       "severity": "warning",
@@ -132,26 +132,6 @@
       "key": "issue_open",
       "message": "the API reports 0 issues, against 6 stored (duplicated data; tolerance 5)",
       "since": "2026-12-14"
-    },
-    {
-      "id": "af2bba2447c1",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "plausible",
-      "project": "revdepcheck",
-      "target": "revdepcheck.r-lib.org",
-      "message": "no data for the last 3 days, while it had data on 21 of the 28 days before",
-      "since": "2026-12-23"
-    },
-    {
-      "id": "b983343abca7",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "plausible",
-      "project": "bonsai",
-      "target": "bonsai.tidymodels.org",
-      "message": "no data for the last 3 days, while it had data on 21 of the 28 days before",
-      "since": "2026-12-23"
     },
     {
       "id": "d7475e3f9f2a",
@@ -167,14 +147,14 @@
       "since": "2026-12-11"
     },
     {
-      "id": "f34ec709f342",
-      "check": "reconcile.unavailable",
+      "id": "e96a78590e60",
+      "check": "data.volume",
       "severity": "warning",
       "source": "github",
-      "project": "shinyfiles",
-      "target": "thomasp85/shinyFiles",
-      "message": "no reference totals to compare with: the repository can't be searched",
-      "since": "2026-12-23"
+      "project": "py-shiny",
+      "target": "posit-dev/py-shiny",
+      "message": "no data for the last 3 days, while it had data on 25 of the 28 days before",
+      "since": "2026-12-24"
     },
     {
       "id": "fcb5d1214d8d",
