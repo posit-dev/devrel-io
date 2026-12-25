@@ -7,7 +7,7 @@
       "source": "github",
       "project": "shiny-python",
       "target": "posit-dev/py-shiny",
-      "message": "no data for the last 3 days, while it had data on 25 of the 28 days before",
+      "message": "no data for the last 3 days, while it had data on 24 of the 28 days before",
       "since": "2026-12-24"
     },
     {
@@ -37,18 +37,8 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 39 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 40 days behind; the limit is 1",
       "since": "2026-11-17"
-    },
-    {
-      "id": "4bba1ac602b4",
-      "check": "data.volume",
-      "severity": "warning",
-      "source": "plausible",
-      "project": "bit64",
-      "target": "bit64.r-lib.org",
-      "message": "no data for the last 3 days, while it had data on 22 of the 28 days before",
-      "since": "2026-12-24"
     },
     {
       "id": "51ec3f414a58",
@@ -106,8 +96,18 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 39 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 40 days behind; the limit is 2",
       "since": "2026-11-18"
+    },
+    {
+      "id": "8a1c94d72bf5",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "github",
+      "project": "renv",
+      "target": "rstudio/renv",
+      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
+      "since": "2026-12-25"
     },
     {
       "id": "8b63c82fa481",
@@ -153,7 +153,7 @@
       "source": "github",
       "project": "py-shiny",
       "target": "posit-dev/py-shiny",
-      "message": "no data for the last 3 days, while it had data on 25 of the 28 days before",
+      "message": "no data for the last 3 days, while it had data on 24 of the 28 days before",
       "since": "2026-12-24"
     },
     {
