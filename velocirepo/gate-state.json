@@ -12,14 +12,15 @@
       "since": "2026-12-10"
     },
     {
-      "id": "2f4aee441e95",
-      "check": "reconcile.unavailable",
+      "id": "3caa88a75ad6",
+      "check": "reconcile.totals",
       "severity": "warning",
       "source": "github",
-      "project": "yamark",
-      "target": "t-kalinowski/yamark",
-      "message": "no reference totals to compare with: the repository can't be searched",
-      "since": "2026-12-26"
+      "project": "quarto-web",
+      "target": "quarto-dev/quarto-web",
+      "key": "pr_open",
+      "message": "the API reports 43 pull requests opened, against 46 stored (duplicated data; tolerance 2)",
+      "since": "2026-12-27"
     },
     {
       "id": "412d36e13ef3",
@@ -37,7 +38,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 41 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 42 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -89,6 +90,26 @@
       "since": "2026-12-06"
     },
     {
+      "id": "5ce3c8917829",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "github",
+      "project": "ggsql",
+      "target": "posit-dev/ggsql",
+      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
+      "since": "2026-12-27"
+    },
+    {
+      "id": "6f8f5bad2322",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "plausible",
+      "project": "waldo",
+      "target": "waldo.r-lib.org",
+      "message": "no data for the last 3 days, while it had data on 24 of the 28 days before",
+      "since": "2026-12-27"
+    },
+    {
       "id": "877df53e6214",
       "check": "data.freshness",
       "severity": "warning",
@@ -96,7 +117,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 41 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 42 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {

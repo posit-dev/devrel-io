@@ -1,0 +1,5 @@
+{"source":"github","type":"fork","project_id":"fs","target":"r-lib/fs","datetime":"2026-12-26T07:18:44Z","user":"krlmlr"}
+{"source":"github","type":"comment","project_id":"fs","target":"r-lib/fs","datetime":"2026-12-26T12:45:03Z","ref":447,"user":"krlmlr"}
+{"source":"github","type":"pr_open","project_id":"fs","target":"r-lib/fs","datetime":"2026-12-26T12:45:38Z","ref":532,"user":"krlmlr"}
+{"source":"github","type":"pr_merge","project_id":"fs","target":"r-lib/fs","datetime":"2026-12-26T19:57:17Z","ref":532,"user":"krlmlr"}
+{"source":"github","type":"issue_close","project_id":"fs","target":"r-lib/fs","datetime":"2026-12-26T19:57:18Z","ref":447,"user":"arthurgailes"}

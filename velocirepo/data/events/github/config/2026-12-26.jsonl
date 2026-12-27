@@ -1,0 +1,15 @@
+{"source":"github","type":"pr_merge","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T04:21:13Z","ref":60,"user":"andrie"}
+{"source":"github","type":"pr_open","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T04:25:10Z","ref":61,"user":"andrie"}
+{"source":"github","type":"pr_merge","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T14:47:37Z","ref":61,"user":"andrie"}
+{"source":"github","type":"issue_close","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T14:47:38Z","ref":59,"user":"andrie"}
+{"source":"github","type":"issue_close","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T14:47:38Z","ref":55,"user":"aramirezreyes"}
+{"source":"github","type":"issue_close","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T14:47:38Z","ref":24,"user":"vpanfilov"}
+{"source":"github","type":"fork","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T15:44:01Z","user":"M-Colley"}
+{"source":"github","type":"pr_open","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T15:44:06Z","ref":62,"user":"M-Colley"}
+{"source":"github","type":"comment","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T16:23:06Z","ref":25,"user":"andrie"}
+{"source":"github","type":"comment","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T16:24:27Z","ref":30,"user":"andrie"}
+{"source":"github","type":"comment","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T16:24:48Z","ref":32,"user":"andrie"}
+{"source":"github","type":"issue_close","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T16:26:25Z","ref":23,"user":"r2evans"}
+{"source":"github","type":"comment","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T16:26:25Z","ref":23,"user":"andrie"}
+{"source":"github","type":"issue_close","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T16:27:30Z","ref":45,"user":"epruesse"}
+{"source":"github","type":"comment","project_id":"config","target":"rstudio/config","datetime":"2026-12-26T16:27:30Z","ref":45,"user":"andrie"}

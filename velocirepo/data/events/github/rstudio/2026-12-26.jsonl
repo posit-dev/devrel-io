@@ -1,0 +1,12 @@
+{"source":"github","type":"issue_open","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T13:10:20Z","ref":20135,"user":"cvoeten"}
+{"source":"github","type":"fork","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T14:31:32Z","user":"ronblum"}
+{"source":"github","type":"issue_close","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T15:22:02Z","ref":19007,"user":"ronblum"}
+{"source":"github","type":"pr_open","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T17:22:36Z","ref":20136,"user":"gtritchie"}
+{"source":"github","type":"issue_open","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T17:27:53Z","ref":20137,"user":"gtritchie"}
+{"source":"github","type":"pr_open","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T17:32:24Z","ref":20138,"user":"gtritchie"}
+{"source":"github","type":"comment","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T17:42:38Z","ref":20136,"user":"github-actions[bot]"}
+{"source":"github","type":"pr_merge","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T17:52:41Z","ref":20136,"user":"gtritchie"}
+{"source":"github","type":"comment","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T18:14:07Z","ref":20138,"user":"github-actions[bot]"}
+{"source":"github","type":"pr_merge","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T18:17:15Z","ref":20138,"user":"gtritchie"}
+{"source":"github","type":"issue_open","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T20:18:06Z","ref":20139,"user":"gtritchie"}
+{"source":"github","type":"issue_open","project_id":"rstudio","target":"rstudio/rstudio","datetime":"2026-12-26T20:18:10Z","ref":20140,"user":"gtritchie"}
