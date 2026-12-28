@@ -1,0 +1,5 @@
+{"source":"github","type":"pr_open","project_id":"torch","target":"mlverse/torch","datetime":"2026-12-27T11:06:00Z","ref":1545,"user":"dfalbel"}
+{"source":"github","type":"pr_merge","project_id":"torch","target":"mlverse/torch","datetime":"2026-12-27T11:07:08Z","ref":1543,"user":"dfalbel"}
+{"source":"github","type":"issue_close","project_id":"torch","target":"mlverse/torch","datetime":"2026-12-27T11:07:09Z","ref":1524,"user":"apiqwe"}
+{"source":"github","type":"pr_merge","project_id":"torch","target":"mlverse/torch","datetime":"2026-12-27T11:10:36Z","ref":1544,"user":"dfalbel"}
+{"source":"github","type":"pr_open","project_id":"torch","target":"mlverse/torch","datetime":"2026-12-27T11:34:50Z","ref":1546,"user":"dfalbel"}
