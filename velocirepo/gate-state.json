@@ -7,7 +7,7 @@
       "source": "github",
       "project": "shiny-python",
       "target": "posit-dev/py-shiny",
-      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
+      "message": "no data for the last 3 days, while it had data on 22 of the 28 days before",
       "since": "2026-12-29"
     },
     {
@@ -31,13 +31,23 @@
       "since": "2026-11-17"
     },
     {
+      "id": "44755e6f1c20",
+      "check": "reconcile.unavailable",
+      "severity": "warning",
+      "source": "github",
+      "project": "foot",
+      "target": "cak/foot",
+      "message": "no reference totals to compare with: the repository can't be searched",
+      "since": "2026-12-30"
+    },
+    {
       "id": "46440b11a94f",
       "check": "data.freshness",
       "severity": "warning",
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 44 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 45 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -89,27 +99,6 @@
       "since": "2026-12-06"
     },
     {
-      "id": "6aede4b017ce",
-      "check": "reconcile.unavailable",
-      "severity": "warning",
-      "source": "github",
-      "project": "elf",
-      "target": "cak/elf",
-      "message": "no reference totals to compare with: the repository can't be searched",
-      "since": "2026-12-29"
-    },
-    {
-      "id": "75fee2fce4f5",
-      "check": "reconcile.totals",
-      "severity": "warning",
-      "source": "github",
-      "project": "quickr",
-      "target": "t-kalinowski/quickr",
-      "key": "pr_merge",
-      "message": "the API reports 132 merged pull requests, against 119 stored (missing data; tolerance 5)",
-      "since": "2026-12-29"
-    },
-    {
       "id": "877df53e6214",
       "check": "data.freshness",
       "severity": "warning",
@@ -117,7 +106,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 44 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 45 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
@@ -175,8 +164,18 @@
       "source": "github",
       "project": "py-shiny",
       "target": "posit-dev/py-shiny",
-      "message": "no data for the last 3 days, while it had data on 23 of the 28 days before",
+      "message": "no data for the last 3 days, while it had data on 22 of the 28 days before",
       "since": "2026-12-29"
+    },
+    {
+      "id": "f34ec709f342",
+      "check": "reconcile.unavailable",
+      "severity": "warning",
+      "source": "github",
+      "project": "shinyfiles",
+      "target": "thomasp85/shinyFiles",
+      "message": "no reference totals to compare with: the repository can't be searched",
+      "since": "2026-12-30"
     },
     {
       "id": "fcb5d1214d8d",
