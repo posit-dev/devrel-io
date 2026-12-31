@@ -1,0 +1,4 @@
+{"source":"github","type":"issue_open","project_id":"rpostgres","target":"r-dbi/RPostgres","datetime":"2026-12-30T19:15:15Z","ref":695,"user":"krlmlr"}
+{"source":"github","type":"comment","project_id":"rpostgres","target":"r-dbi/RPostgres","datetime":"2026-12-30T19:15:16Z","ref":695,"user":"krlmlr"}
+{"source":"github","type":"issue_close","project_id":"rpostgres","target":"r-dbi/RPostgres","datetime":"2026-12-30T19:15:17Z","ref":695,"user":"krlmlr"}
+{"source":"github","type":"pr_merge","project_id":"rpostgres","target":"r-dbi/RPostgres","datetime":"2026-12-30T21:55:29Z","ref":694,"user":"krlmlr"}

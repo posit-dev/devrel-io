@@ -1,0 +1,5 @@
+{"source":"github","type":"fork","project_id":"nanoparquet","target":"r-lib/nanoparquet","datetime":"2026-12-30T17:55:37Z","user":"colin-ww"}
+{"source":"github","type":"pr_open","project_id":"nanoparquet","target":"r-lib/nanoparquet","datetime":"2026-12-30T19:33:03Z","ref":194,"user":"m-muecke"}
+{"source":"github","type":"pr_merge","project_id":"nanoparquet","target":"r-lib/nanoparquet","datetime":"2026-12-30T20:00:23Z","ref":194,"user":"m-muecke"}
+{"source":"github","type":"issue_close","project_id":"nanoparquet","target":"r-lib/nanoparquet","datetime":"2026-12-30T20:00:25Z","ref":192,"user":"KathirK12"}
+{"source":"github","type":"comment","project_id":"nanoparquet","target":"r-lib/nanoparquet","datetime":"2026-12-30T20:00:28Z","ref":194,"user":"gaborcsardi"}
