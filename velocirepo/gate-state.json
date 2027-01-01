@@ -1,6 +1,19 @@
 {
   "findings": [
     {
+      "id": "2697e99b4445",
+      "check": "data.integrity",
+      "severity": "warning",
+      "source": "github",
+      "project": "dbi",
+      "key": "duplicate events/github/dbi/2026-12-31.jsonl",
+      "message": "line 13: duplicate of line 12",
+      "paths": [
+        "events/github/dbi/2026-12-31.jsonl"
+      ],
+      "since": "2027-01-01"
+    },
+    {
       "id": "2aea3b4265de",
       "check": "reconcile.totals",
       "severity": "warning",
@@ -27,7 +40,7 @@
       "source": "github",
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
-      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 46 days behind; the limit is 1",
+      "message": "quarto-dev/quarto-gallery was last fetched through 2026-11-15, 47 days behind; the limit is 1",
       "since": "2026-11-17"
     },
     {
@@ -85,7 +98,7 @@
       "source": "github",
       "project": "ggsql",
       "target": "posit-dev/ggsql",
-      "message": "no data for the last 3 days, while it had data on 22 of the 28 days before",
+      "message": "no data for the last 3 days, while it had data on 21 of the 28 days before",
       "since": "2026-12-31"
     },
     {
@@ -96,7 +109,7 @@
       "project": "quarto-gallery",
       "target": "quarto-dev/quarto-gallery",
       "key": "stars",
-      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 46 days behind; the limit is 2",
+      "message": "quarto-dev/quarto-gallery was last its stars fetched through 2026-11-15, 47 days behind; the limit is 2",
       "since": "2026-11-18"
     },
     {
@@ -131,8 +144,32 @@
       "project": "assistant-feedback",
       "target": "posit-dev/assistant-feedback",
       "key": "issue_open",
-      "message": "the API reports 137 issues, against 127 stored (missing data; tolerance 9)",
+      "message": "the API reports 138 issues, against 128 stored (missing data; tolerance 9)",
       "since": "2026-12-26"
+    },
+    {
+      "id": "b10bcc6cb629",
+      "check": "data.integrity",
+      "severity": "error",
+      "source": "github",
+      "project": "dbi",
+      "target": "r-dbi/DBI",
+      "key": "events duplicates added",
+      "message": "1 events stored twice (comment: 1) on 2026-12-31",
+      "paths": [
+        "events/github/dbi/"
+      ],
+      "since": "2027-01-01"
+    },
+    {
+      "id": "b655adb5bfcc",
+      "check": "data.volume",
+      "severity": "warning",
+      "source": "pypi",
+      "project": "circleci-to-sqlite",
+      "target": "circleci-to-sqlite",
+      "message": "no data for the last 3 days, while it had data on 21 of the 28 days before",
+      "since": "2027-01-01"
     },
     {
       "id": "d7475e3f9f2a",

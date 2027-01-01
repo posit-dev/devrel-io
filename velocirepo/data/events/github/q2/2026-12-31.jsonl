@@ -1,0 +1,5 @@
+{"source":"github","type":"pr_open","project_id":"q2","target":"quarto-dev/q2","datetime":"2026-12-31T00:02:48Z","ref":1849,"user":"cscheid-autofix-bot"}
+{"source":"github","type":"comment","project_id":"q2","target":"quarto-dev/q2","datetime":"2026-12-31T00:03:17Z","ref":1849,"user":"posit-snyk-bot"}
+{"source":"github","type":"issue_close","project_id":"q2","target":"quarto-dev/q2","datetime":"2026-12-31T03:55:01Z","ref":1747,"user":"vocaro"}
+{"source":"github","type":"comment","project_id":"q2","target":"quarto-dev/q2","datetime":"2026-12-31T03:55:01Z","ref":1747,"user":"vocaro"}
+{"source":"github","type":"comment","project_id":"q2","target":"quarto-dev/q2","datetime":"2026-12-31T18:46:54Z","ref":1809,"user":"gordonwoodhull"}
