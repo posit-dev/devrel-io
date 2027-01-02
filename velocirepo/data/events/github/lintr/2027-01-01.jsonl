@@ -1,0 +1,13 @@
+{"source":"github","type":"pr_open","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T09:05:07Z","ref":3271,"user":"MichaelChirico"}
+{"source":"github","type":"comment","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T09:08:24Z","ref":3271,"user":"codecov[bot]"}
+{"source":"github","type":"pr_merge","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T09:12:07Z","ref":3271,"user":"MichaelChirico"}
+{"source":"github","type":"comment","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T14:56:50Z","ref":3254,"user":"RealBhupesh"}
+{"source":"github","type":"comment","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T17:07:04Z","ref":2067,"user":"MichaelChirico"}
+{"source":"github","type":"issue_close","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T17:07:05Z","ref":2067,"user":"MichaelChirico"}
+{"source":"github","type":"comment","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T17:07:06Z","ref":1976,"user":"MichaelChirico"}
+{"source":"github","type":"comment","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T17:07:07Z","ref":2135,"user":"MichaelChirico"}
+{"source":"github","type":"pr_open","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T19:39:28Z","ref":3272,"user":"MichaelChirico"}
+{"source":"github","type":"pr_open","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T19:39:30Z","ref":3273,"user":"MichaelChirico"}
+{"source":"github","type":"comment","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T19:42:09Z","ref":3272,"user":"codecov[bot]"}
+{"source":"github","type":"comment","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T19:44:29Z","ref":3273,"user":"codecov[bot]"}
+{"source":"github","type":"pr_merge","project_id":"lintr","target":"r-lib/lintr","datetime":"2027-01-01T21:05:02Z","ref":3272,"user":"MichaelChirico"}
